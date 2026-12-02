@@ -1,0 +1,7 @@
+User,delegateAddress,delegationStatus
+sam@harbor.example,manager@harbor.example,accepted
+supplies@harbor.example,Sam@Harbor.Example,accepted
+dispatch@harbor.example,sam@harbor.example,pending
+archives@harbor.example,sam@harbor.example,needs-review
+cashdesk@harbor.example,pat@harbor.example,accepted
+oldoffice@harbor.example,,

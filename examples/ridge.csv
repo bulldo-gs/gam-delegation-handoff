@@ -1,0 +1,3 @@
+User,delegateAddress,delegationStatus
+sam@ridge.example,coordinator@ridge.example,pending
+room@ridge.example,shift@ridge.example,accepted
